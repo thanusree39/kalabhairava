@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padding</title>
+    <style>
+        h1 {
+            color: blue;
+            border: 2px solid green;
+            margin: 0px;
+            padding: 10px;
+        }
+
+        h2 {
+            color: red;
+            border: 4px solid rgb(156, 23, 147);
+            margin: 3px;
+            padding-left: 3px;
+        }
+
+        h3 {
+            color: rgb(79, 36, 210);
+            border: 20px solid rgb(217, 47, 104);
+            margin: 10px;
+            padding-right: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1> This is heading1</h1>
+    <h2> heading 2</h2>
+    <h3>heading 3</h3>
+    <link rel="stylesheet" href="style.css">
+</body>
+
+</html>
